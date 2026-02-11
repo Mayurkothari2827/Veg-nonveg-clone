@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VegNonVeg | Premium Sneakers, Streetwear & Lifestyle</title>
+  <meta name="description" content="Shop the latest sneaker launches, premium streetwear apparel, and lifestyle products. India's premier destination for authentic sneakers and street culture.">
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💚</text></svg>">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-hearts">
+      <div class="loading-heart">♥</div>
+      <div class="loading-heart">♥</div>
+    </div>
+    <div class="loading-text">Loading</div>
+  </div>
+
+  <!-- SIDEBAR OVERLAY -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- SIDEBAR MENU -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="logo" style="position:static;transform:none;">
+        <div class="logo-heart green">♥</div>
+        <div class="logo-heart red">♥</div>
+      </div>
+      <button class="sidebar-close" id="sidebarClose">✕</button>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#" class="sidebar-nav-item">New In</a>
+      <a href="#" class="sidebar-nav-item">Apparel</a>
+      <a href="#" class="sidebar-nav-item">Footwear</a>
+      <a href="#" class="sidebar-nav-item">Running</a>
+      <a href="#" class="sidebar-nav-item">VegNonVeg</a>
+      <a href="#" class="sidebar-nav-item">Women</a>
+      <a href="#" class="sidebar-nav-item">Lifestyle</a>
+      <a href="#" class="sidebar-nav-item">Brands</a>
+      <a href="#" class="sidebar-nav-item">Markdowns</a>
+      <a href="#" class="sidebar-nav-item">Shop The Look</a>
+    </nav>
+    <div class="sidebar-section">
+      <h4>Account</h4>
+      <div class="sidebar-links">
+        <a href="#">Sign In</a>
+        <a href="#">Create Account</a>
+      </div>
+    </div>
+    <div class="sidebar-section">
+      <h4>Information</h4>
+      <div class="sidebar-links">
+        <a href="#">About Us</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns & Exchange</a>
+        <a href="#">Legal</a>
+        <a href="#">Careers</a>
+      </div>
+    </div>
+    <div class="sidebar-section">
+      <h4>Newsletter</h4>
+      <div class="sidebar-newsletter">
+        <input type="email" placeholder="Your email address">
+        <button>→</button>
+      </div>
+    </div>
+    <div class="sidebar-social">
+      <a href="#" title="Facebook">f</a>
+      <a href="#" title="Instagram">ig</a>
+      <a href="#" title="WhatsApp">wa</a>
+      <a href="#" title="YouTube">yt</a>
+    </div>
+  </aside>
+
+  <!-- SEARCH MODAL -->
+  <div class="search-modal" id="searchModal">
+    <div class="search-modal-inner">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input type="text" placeholder="Search for sneakers, apparel..." id="searchInput" autocomplete="off">
+        <button class="search-close" id="searchClose">✕</button>
+      </div>
+      <div class="search-suggestions">
+        <h4>Popular Searches</h4>
+        <a href="#">Nike Dunk Low</a>
+        <a href="#">Air Jordan 1</a>
+        <a href="#">New Balance 550</a>
+        <a href="#">Adidas Samba</a>
+        <a href="#">Puma Suede</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    Free Shipping on orders above ₹4,999 &nbsp;|&nbsp; Easy Returns within 7 days
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-main">
+      <div class="header-left">
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <a href="#" class="logo" id="logoLink">
+        <div class="logo-heart green">♥</div>
+        <div class="logo-heart red">♥</div>
+      </a>
+
+      <div class="header-right">
+        <button class="header-icon" id="searchBtn" aria-label="Search">🔍</button>
+        <button class="header-icon" aria-label="Wishlist">☆</button>
+        <button class="header-icon" aria-label="Account">👤</button>
+        <button class="header-icon" aria-label="Cart">
+          🛍
+          <span class="badge">2</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- SUB NAVIGATION -->
+    <nav class="subnav" id="subnav">
+      <ul class="subnav-list">
+        <li class="subnav-item"><a href="#">New In</a></li>
+        <li class="subnav-item"><a href="#">Apparel</a></li>
+        <li class="subnav-item"><a href="#">Footwear</a></li>
+        <li class="subnav-item"><a href="#">Running</a></li>
+        <li class="subnav-item"><a href="#">VegNonVeg</a></li>
+        <li class="subnav-item"><a href="#">Women</a></li>
+        <li class="subnav-item"><a href="#">Lifestyle</a></li>
+        <li class="subnav-item"><a href="#">Brands</a></li>
+        <li class="subnav-item"><a href="#">Markdowns</a></li>
+        <li class="subnav-item"><a href="#">Shop The Look</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" id="heroSection">
+    <div class="hero-slider" id="heroSlider">
+      <!-- Slide 1 -->
+      <div class="hero-slide active" data-slide="0">
+        <img src="images/hero_banner.png" alt="Valentine's Drop - Premium Streetwear">
+        <div class="hero-overlay" style="background: linear-gradient(135deg, rgba(100,0,30,0.5), rgba(40,0,60,0.5));">
+          <h1>Yours Mine Ours</h1>
+          <p>Shop Our Valentine's Unisex Curation</p>
+          <button class="hero-cta-btn">Shop Now</button>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="hero-slide" data-slide="1">
+        <div style="width:100%;height:75vh;background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);"></div>
+        <div class="hero-overlay">
+          <h1>Top Tier Denim</h1>
+          <p>Premium Selvedge Collection</p>
+          <button class="hero-cta-btn">Explore</button>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="hero-slide" data-slide="2">
+        <div style="width:100%;height:75vh;background:linear-gradient(135deg,#0d0d0d,#1a1a1a,#2d2d2d);"></div>
+        <div class="hero-overlay">
+          <h1>New Arrivals</h1>
+          <p>Spring Summer 2026</p>
+          <button class="hero-cta-btn">View Collection</button>
+        </div>
+      </div>
+    </div>
+    <button class="hero-nav prev" id="heroPrev">‹</button>
+    <button class="hero-nav next" id="heroNext">›</button>
+    <div class="hero-dots" id="heroDots">
+      <button class="hero-dot active" data-dot="0"></button>
+      <button class="hero-dot" data-dot="1"></button>
+      <button class="hero-dot" data-dot="2"></button>
+    </div>
+  </section>
+
+  <!-- SNEAKER LAUNCHES -->
+  <section class="section" id="sneakerLaunches">
+    <div class="section-header">
+      <h2 class="section-title">Sneaker Launches</h2>
+      <p class="section-subtitle">The latest drops you don't want to miss</p>
+      <a href="#" class="view-all-link">View All</a>
+    </div>
+    <div class="product-grid" id="sneakerGrid">
+      <!-- Products will be injected by JS -->
+    </div>
+  </section>
+
+  <!-- PROMO BANNER -->
+  <section class="promo-banner" id="promoBanner">
+    <div class="promo-banner-inner">
+      <div class="promo-banner-bg" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); width:100%; height:100%;"></div>
+      <div class="promo-banner-content">
+        <h2>Top Tier Denim</h2>
+        <p>Explore the premium selvedge collection</p>
+        <button class="hero-cta-btn" style="margin-top:24px;">Shop Denim</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT'S HOT IN APPAREL -->
+  <section class="section" id="apparelSection">
+    <div class="section-header">
+      <h2 class="section-title">What's Hot In Apparel</h2>
+      <p class="section-subtitle">Curated streetwear essentials</p>
+      <a href="#" class="view-all-link">View All</a>
+    </div>
+    <div class="product-grid" id="apparelGrid">
+      <!-- Products will be injected by JS -->
+    </div>
+  </section>
+
+  <!-- BRAND MARQUEE -->
+  <div class="brand-marquee">
+    <div class="marquee-track" id="marqueeTrack">
+      <!-- Will be duplicated by JS -->
+    </div>
+  </div>
+
+  <!-- SHOP THE LOOK -->
+  <section class="shop-look-section" id="shopLookSection">
+    <div class="section-header">
+      <h2 class="section-title">Shop The Look</h2>
+      <p class="section-subtitle">Complete outfits curated for you</p>
+    </div>
+    <div class="shop-look-grid" id="shopLookGrid">
+      <!-- Will be injected by JS -->
+    </div>
+  </section>
+
+  <!-- COMMUNITY SECTION -->
+  <section class="community-section" id="communitySection">
+    <div class="section-header">
+      <h2 class="section-title">Our Community + Culture + Events</h2>
+      <p class="section-subtitle">VNV Stories</p>
+    </div>
+    <div class="community-grid" id="communityGrid">
+      <!-- Will be injected by JS -->
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section" id="newsletterSection">
+    <h2>Sign Up For Newsletter</h2>
+    <p>Be the first to know about new drops & exclusive offers</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" placeholder="Enter your email address" required>
+      <button type="submit">→</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">New In</a></li>
+          <li><a href="#">Footwear</a></li>
+          <li><a href="#">Apparel</a></li>
+          <li><a href="#">Running</a></li>
+          <li><a href="#">Lifestyle</a></li>
+          <li><a href="#">Markdowns</a></li>
+          <li><a href="#">Shop The Look</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Brands</h4>
+        <ul>
+          <li><a href="#">Nike</a></li>
+          <li><a href="#">Jordan</a></li>
+          <li><a href="#">Adidas</a></li>
+          <li><a href="#">New Balance</a></li>
+          <li><a href="#">Puma</a></li>
+          <li><a href="#">Converse</a></li>
+          <li><a href="#">Asics</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns & Exchange</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Track Order</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us On</h4>
+        <div class="footer-social">
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="Instagram">ig</a>
+          <a href="#" title="WhatsApp">wa</a>
+          <a href="#" title="YouTube">yt</a>
+        </div>
+        <br>
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Legal</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 VEGNONVEG. All rights reserved.</p>
+      <div class="footer-payment">
+        <span>VISA</span>
+        <span>Mastercard</span>
+        <span>UPI</span>
+        <span>Amex</span>
+        <span>RuPay</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRODUCT TOAST -->
+  <div class="product-toast" id="productToast">
+    <img class="product-toast-img" id="toastImg" src="" alt="Product">
+    <div class="product-toast-info">
+      <h4 id="toastTitle">NIKE DUNK LOW</h4>
+      <p id="toastDesc">Trending in British Tan colorway</p>
+      <span class="product-toast-cta">Shop Now</span>
+    </div>
+    <button class="product-toast-close" id="toastClose">✕</button>
+  </div>
+
+  <!-- CHAT WIDGET -->
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-tooltip">Hey! Let's chat</div>
+    <button class="chat-btn" aria-label="Chat">💬</button>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
